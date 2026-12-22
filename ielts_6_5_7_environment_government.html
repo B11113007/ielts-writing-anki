@@ -1,0 +1,1848 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IELTS 6.5–7 Environment 核心單字 | 翻牌學習</title>
+  <style>
+    /* ==========================================================================
+       設計系統與基礎變數（淺色系極簡現代風格）
+       ========================================================================== */
+    :root {
+      --bg-body: #f5f7f6;
+      --bg-surface: #ffffff;
+      --bg-subtle: #edf1ef;
+      --border-color: #dde3e0;
+      --border-strong: #c6d0cb;
+
+      --text-primary: #18221e;
+      --text-secondary: #51615a;
+      --text-muted: #7a8a82;
+
+      --accent: #0f766e;
+      --accent-hover: #0d625b;
+      --accent-soft: #e6f4f2;
+
+      --danger: #dc2626;
+      --danger-bg: #fef2f2;
+
+      /* 分類標籤配色 */
+      --cat-problems-bg: #fef2f2;
+      --cat-problems-text: #b91c1c;
+      --cat-ecosystem-bg: #eff6ff;
+      --cat-ecosystem-text: #1d4ed8;
+      --cat-solutions-bg: #ecfdf5;
+      --cat-solutions-text: #047857;
+      --cat-accountability-bg: #f5f3ff;
+      --cat-accountability-text: #6d28d9;
+      --cat-government-bg: #fffbeb;
+      --cat-government-text: #b45309;
+
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --shadow-sm: 0 2px 6px rgba(15, 34, 26, 0.04);
+      --shadow-card: 0 14px 36px rgba(15, 34, 26, 0.08), 0 2px 8px rgba(15, 34, 26, 0.04);
+      --transition: 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-body: #0f1614;
+        --bg-surface: #18221e;
+        --bg-subtle: #202d28;
+        --border-color: #2a3a34;
+        --border-strong: #394d45;
+
+        --text-primary: #ecf2ef;
+        --text-secondary: #a8bab2;
+        --text-muted: #7c9188;
+
+        --accent: #14b8a6;
+        --accent-hover: #0d9488;
+        --accent-soft: rgba(20, 184, 166, 0.14);
+
+        --danger: #f87171;
+        --danger-bg: rgba(239, 68, 68, 0.15);
+
+        --cat-problems-bg: rgba(239, 68, 68, 0.15);
+        --cat-problems-text: #fca5a5;
+        --cat-ecosystem-bg: rgba(59, 130, 246, 0.15);
+        --cat-ecosystem-text: #93c5fd;
+        --cat-solutions-bg: rgba(16, 185, 129, 0.15);
+        --cat-solutions-text: #6ee7b7;
+        --cat-accountability-bg: rgba(139, 92, 246, 0.15);
+        --cat-accountability-text: #c4b5fd;
+        --cat-government-bg: rgba(245, 158, 11, 0.15);
+        --cat-government-text: #fcd34d;
+
+        --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.25);
+        --shadow-card: 0 14px 36px rgba(0, 0, 0, 0.4);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Inter", "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-body);
+      color: var(--text-primary);
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ==========================================================================
+       主容器與頁首
+       ========================================================================== */
+    .app-container {
+      width: 100%;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 20px 16px 56px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      flex: 1;
+    }
+
+    .app-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .brand h1 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    .brand p {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn-tool {
+      appearance: none;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      color: var(--text-secondary);
+      padding: 8px 13px;
+      border-radius: var(--radius-sm);
+      font-size: 0.83rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-tool:hover {
+      border-color: var(--border-strong);
+      color: var(--text-primary);
+      background: var(--bg-subtle);
+    }
+
+    .btn-tool.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-tool.primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    /* ==========================================================================
+       模式切換器 (翻牌練習 / 全部卡片總覽)
+       ========================================================================== */
+    .mode-switcher {
+      display: inline-flex;
+      background: var(--bg-subtle);
+      padding: 4px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-color);
+      align-self: flex-start;
+      gap: 4px;
+    }
+
+    .mode-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      padding: 8px 18px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .mode-btn:hover {
+      color: var(--text-primary);
+    }
+
+    .mode-btn.active {
+      background: var(--bg-surface);
+      color: var(--accent);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* ==========================================================================
+       分類篩選器與搜尋列
+       ========================================================================== */
+    .filter-toolbar {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-pill {
+      appearance: none;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      color: var(--text-secondary);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.83rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .filter-pill:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .filter-pill.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(15, 118, 110, 0.25);
+    }
+
+    .search-box {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 14px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 10px 38px 10px 38px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      font-size: 0.9rem;
+      font-family: inherit;
+      box-shadow: var(--shadow-sm);
+      transition: all var(--transition);
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .btn-clear-search {
+      position: absolute;
+      right: 10px;
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 1.15rem;
+      cursor: pointer;
+      padding: 4px 6px;
+      line-height: 1;
+    }
+
+    .btn-clear-search:hover {
+      color: var(--text-primary);
+    }
+
+    /* ==========================================================================
+       3D 翻牌舞台 (翻牌練習模式)
+       ========================================================================== */
+    .study-view {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      max-width: 780px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .study-progress-bar {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .study-progress-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .progress-counter {
+      color: var(--accent);
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 6px;
+      background: var(--bg-subtle);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), #10b981);
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+
+    .stage {
+      perspective: 1200px;
+      width: 100%;
+      min-height: 360px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .card-scene {
+      width: 100%;
+      height: 360px;
+      position: relative;
+      cursor: pointer;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .card-inner {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .card-scene.is-flipped .card-inner {
+      transform: rotateY(180deg);
+    }
+
+    .card-face {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+      padding: 28px 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card-back {
+      transform: rotateY(180deg);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .badge-category {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+
+    .badge-problems { background: var(--cat-problems-bg); color: var(--cat-problems-text); }
+    .badge-ecosystem { background: var(--cat-ecosystem-bg); color: var(--cat-ecosystem-text); }
+    .badge-solutions { background: var(--cat-solutions-bg); color: var(--cat-solutions-text); }
+    .badge-accountability { background: var(--cat-accountability-bg); color: var(--cat-accountability-text); }
+    .badge-government { background: var(--cat-government-bg); color: var(--cat-government-text); }
+
+    .badge-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .badge-sub {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 500;
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-color);
+    }
+
+    .card-note {
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      background: var(--accent-soft);
+      border-left: 3px solid var(--accent);
+      padding: 8px 12px;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      line-height: 1.45;
+    }
+
+    .ov-note {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      background: var(--bg-subtle);
+      padding: 6px 10px;
+      border-radius: var(--radius-sm);
+      line-height: 1.4;
+    }
+
+    .card-index-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* 正面內容 */
+    .front-center {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      margin: auto 0;
+    }
+
+    .word-text {
+      font-size: clamp(1.85rem, 4.5vw, 2.8rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--text-primary);
+      line-height: 1.15;
+    }
+
+    .word-pos {
+      font-size: 1rem;
+      font-style: italic;
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    .btn-speak {
+      appearance: none;
+      margin-top: 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(15, 118, 110, 0.25);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .btn-speak:hover {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-speak.small {
+      margin-top: 0;
+      padding: 4px 10px;
+      font-size: 0.75rem;
+    }
+
+    .card-hint {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* 背面內容 */
+    .back-content {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin: auto 0;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+
+    .meaning-block {
+      border-left: 4px solid var(--accent);
+      padding-left: 14px;
+    }
+
+    .meaning-label {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 2px;
+    }
+
+    .meaning-text {
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .detail-box {
+      background: var(--bg-body);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .detail-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .detail-title {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      letter-spacing: 0.02em;
+    }
+
+    .collocation-en {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .collocation-zh {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      margin-left: 6px;
+      font-weight: 500;
+    }
+
+    .example-text {
+      font-size: 0.96rem;
+      color: var(--text-primary);
+      line-height: 1.55;
+    }
+
+    /* 簡單直覺的導覽控制列 */
+    .nav-controls {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr 1fr;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .btn-nav {
+      appearance: none;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all var(--transition);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-nav:hover:not(:disabled) {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .btn-nav:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-nav.flip-btn {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(15, 118, 110, 0.25);
+    }
+
+    .btn-nav.flip-btn:hover:not(:disabled) {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+      color: #ffffff;
+    }
+
+    .nav-sub-actions {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn-shuffle {
+      appearance: none;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      color: var(--text-secondary);
+      padding: 7px 16px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all var(--transition);
+    }
+
+    .btn-shuffle:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .shortcut-footer {
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    kbd {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-bottom-width: 2px;
+      border-radius: 4px;
+      padding: 1px 6px;
+      font-family: inherit;
+      font-size: 0.74rem;
+      color: var(--text-primary);
+    }
+
+    /* 空狀態 */
+    .empty-state {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+      padding: 48px 24px;
+      text-align: center;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .empty-state.visible {
+      display: flex;
+    }
+
+    /* ==========================================================================
+       全部卡片總覽模式 (All Cards Overview)
+       ========================================================================== */
+    .overview-view {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .overview-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 16px;
+    }
+
+    .ov-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+    }
+
+    .ov-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(15, 34, 26, 0.08);
+      border-color: var(--border-strong);
+    }
+
+    .ov-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .ov-word-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .ov-word {
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      line-height: 1.25;
+    }
+
+    .ov-pos {
+      font-size: 0.85rem;
+      font-style: italic;
+      color: var(--text-muted);
+      font-weight: 500;
+      margin-left: 4px;
+    }
+
+    .ov-meaning {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      border-left: 3px solid var(--accent);
+      padding-left: 10px;
+    }
+
+    .ov-colloc {
+      background: var(--bg-body);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+      font-size: 0.84rem;
+    }
+
+    .ov-colloc-en {
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .ov-colloc-zh {
+      color: var(--text-secondary);
+      margin-left: 4px;
+    }
+
+    .ov-example {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+      flex: 1;
+    }
+
+    .ov-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding-top: 10px;
+      border-top: 1px solid var(--bg-subtle);
+    }
+
+    .btn-ov-action {
+      appearance: none;
+      border: 1px solid var(--border-color);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      padding: 6px 11px;
+      border-radius: var(--radius-sm);
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .btn-ov-action:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .btn-ov-action.delete:hover {
+      border-color: var(--danger);
+      color: var(--danger);
+      background: var(--danger-bg);
+    }
+
+    .ov-empty {
+      background: var(--bg-surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 40px 20px;
+      text-align: center;
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* ==========================================================================
+       彈窗 (Modal) 與通知 Toast
+       ========================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 22, 20, 0.55);
+      backdrop-filter: blur(2px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-dialog {
+      width: 100%;
+      max-width: 480px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.25);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .modal-header h3 { font-size: 1.12rem; font-weight: 700; }
+
+    .btn-close {
+      background: transparent;
+      border: none;
+      font-size: 1.4rem;
+      color: var(--text-muted);
+      cursor: pointer;
+      line-height: 1;
+      padding: 4px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .form-group label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 9px 12px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      font-family: inherit;
+      color: var(--text-primary);
+      background: var(--bg-surface);
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-top: 6px;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--text-primary);
+      color: var(--bg-body);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 200;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* ==========================================================================
+       響應式調整
+       ========================================================================== */
+    @media (max-width: 600px) {
+      .app-container { padding: 14px 12px 40px; gap: 14px; }
+      .card-scene { height: 390px; }
+      .card-face { padding: 20px 18px; }
+      .nav-controls { gap: 8px; }
+      .btn-nav { padding: 12px 10px; font-size: 0.88rem; }
+      .shortcut-footer { display: none; }
+      .mode-switcher { width: 100%; }
+      .mode-btn { flex: 1; justify-content: center; padding: 8px 10px; font-size: 0.83rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-container">
+    <!-- 頁首與工具列 -->
+    <header class="app-header">
+      <div class="brand">
+        <h1>IELTS 6.5–7 Environment & Government 核心單字</h1>
+        <p>直覺翻牌學習卡（共收錄 <span id="totalCountLabel">30</span> 張卡片）</p>
+      </div>
+      <div class="header-actions">
+        <button type="button" class="btn-tool primary" id="btnOpenAdd">＋ 新增卡片</button>
+        <button type="button" class="btn-tool" id="btnExport">匯出 JSON</button>
+        <button type="button" class="btn-tool" id="btnImport">匯入 JSON</button>
+        <input type="file" id="importFileInput" accept="application/json" class="hidden" />
+      </div>
+    </header>
+
+    <!-- 檢視模式切換器 -->
+    <div class="mode-switcher" role="tablist" aria-label="切換檢視模式">
+      <button type="button" class="mode-btn active" id="tabStudy" role="tab" aria-selected="true">
+        🗂 翻牌練習 (Flashcards)
+      </button>
+      <button type="button" class="mode-btn" id="tabOverview" role="tab" aria-selected="false">
+        📋 全部卡片總覽 (All Cards)
+      </button>
+    </div>
+
+    <!-- 分類篩選器與搜尋列 -->
+    <div class="filter-toolbar">
+      <nav class="filter-bar" aria-label="單字分類篩選">
+        <button type="button" class="filter-pill active" data-category="ALL">全部 (30)</button>
+        <button type="button" class="filter-pill" data-category="Environment">環境 (25)</button>
+        <button type="button" class="filter-pill" data-category="Government">政府與公共政策 (5)</button>
+      </nav>
+      <div class="search-box hidden" id="searchBox">
+        <span class="search-icon" aria-hidden="true">🔍</span>
+        <input type="text" id="searchInput" class="search-input" placeholder="搜尋單字、中文意思、或搭配詞..." aria-label="搜尋單字卡片" />
+        <button type="button" id="btnClearSearch" class="btn-clear-search hidden" aria-label="清除搜尋">×</button>
+      </div>
+    </div>
+
+    <!-- ======================================================================
+         檢視一：翻牌練習模式 (Simple Flashcard Mode)
+         ====================================================================== -->
+    <section id="studyView" class="study-view">
+      <div class="study-progress-bar">
+        <div class="study-progress-meta">
+          <span id="currentCategoryLabel">目前分類：全部</span>
+          <span class="progress-counter" id="progressCounter">1 / 25</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+
+      <main class="stage">
+        <div class="card-scene" id="cardScene" role="button" tabindex="0" aria-label="單字卡片，點擊或按空白鍵翻面">
+          <div class="card-inner" id="cardInner">
+            <!-- 正面 -->
+            <div class="card-face card-front">
+              <div class="card-top">
+                <div class="badge-group">
+                  <span class="badge-category" id="frontCategory">環境</span>
+                  <span class="badge-sub hidden" id="frontSubTag">子分類</span>
+                </div>
+                <span class="card-index-label" id="frontIndex">#1</span>
+              </div>
+              <div class="front-center">
+                <div class="word-text" id="frontWord">emission</div>
+                <div class="word-pos" id="frontPos">n.</div>
+                <button type="button" class="btn-speak" id="btnSpeakWord" aria-label="朗讀英文單字">
+                  🔊 朗讀單字
+                </button>
+              </div>
+              <div class="card-hint">點擊卡片或按空白鍵（Space）翻面查看答案</div>
+            </div>
+
+            <!-- 背面 -->
+            <div class="card-face card-back">
+              <div class="card-top">
+                <div class="badge-group">
+                  <span class="badge-category" id="backCategory">環境</span>
+                  <span class="badge-sub hidden" id="backSubTag">子分類</span>
+                </div>
+                <span class="card-index-label" id="backWordSummary">word (pos)</span>
+              </div>
+              <div class="back-content">
+                <div class="meaning-block">
+                  <div class="meaning-label">中文意思</div>
+                  <div class="meaning-text" id="backMeaning">排放物</div>
+                </div>
+                <div class="detail-box">
+                  <div class="detail-header">
+                    <span class="detail-title">高頻搭配詞 (Collocation)</span>
+                  </div>
+                  <div>
+                    <span class="collocation-en" id="backCollocationEn">carbon emissions</span>
+                    <span class="collocation-zh" id="backCollocationZh">碳排放</span>
+                  </div>
+                </div>
+                <div class="detail-box">
+                  <div class="detail-header">
+                    <span class="detail-title">例句 (Example)</span>
+                    <button type="button" class="btn-speak small" id="btnSpeakExample" aria-label="朗讀例句">
+                      🔊 朗讀例句
+                    </button>
+                  </div>
+                  <p class="example-text" id="backExample">Example sentence here.</p>
+                </div>
+                <div class="card-note hidden" id="backNote"></div>
+              </div>
+              <div class="card-hint">點擊卡片可翻回正面，或直接按「下一張」繼續</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="empty-state" id="emptyState">
+          <p>此分類目前沒有卡片，請切換其他分類或新增卡片。</p>
+        </div>
+      </main>
+
+      <!-- 上一張 / 翻牌 / 下一張 -->
+      <section class="nav-controls" id="navControls">
+        <button type="button" class="btn-nav" id="btnPrev" aria-label="上一張">
+          ← 上一張
+        </button>
+        <button type="button" class="btn-nav flip-btn" id="btnFlip" aria-label="翻牌">
+          🔄 翻牌
+        </button>
+        <button type="button" class="btn-nav" id="btnNext" aria-label="下一張">
+          下一張 →
+        </button>
+      </section>
+
+      <div class="nav-sub-actions">
+        <button type="button" class="btn-shuffle" id="btnShuffle" aria-label="隨機洗牌">
+          🔀 隨機洗牌
+        </button>
+      </div>
+
+      <!-- 鍵盤快捷鍵提示 -->
+      <footer class="shortcut-footer">
+        <span><kbd>Space</kbd> / <kbd>Enter</kbd> 翻牌</span>
+        <span><kbd>←</kbd> 上一張</span>
+        <span><kbd>→</kbd> 下一張</span>
+        <span><kbd>S</kbd> 隨機洗牌</span>
+      </footer>
+    </section>
+
+    <!-- ======================================================================
+         檢視二：全部卡片總覽模式 (All Cards Overview)
+         ====================================================================== -->
+    <section id="overviewView" class="overview-view hidden" aria-label="全部卡片總覽">
+      <div class="overview-meta">
+        <span>顯示 <strong id="overviewCount">25</strong> 張卡片</span>
+        <span style="font-size:0.78rem; color:var(--text-muted);">點擊「跳至此卡」可立即開啟該張卡片進行翻牌</span>
+      </div>
+      <div class="overview-grid" id="overviewGrid"></div>
+      <div class="ov-empty hidden" id="overviewEmpty">
+        找不到符合條件的單字卡片，請嘗試其他關鍵字或切換分類。
+      </div>
+    </section>
+  </div>
+
+  <!-- 新增自訂卡片彈窗 -->
+  <div class="modal-backdrop" id="addModal" role="dialog" aria-modal="true" aria-labelledby="addModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="addModalTitle">新增自訂單字卡片</h3>
+        <button type="button" class="btn-close" data-close="addModal" aria-label="關閉">×</button>
+      </div>
+      <form id="addCardForm" style="display:flex; flex-direction:column; gap:12px;">
+        <div class="form-group">
+          <label for="newWord">英文單字 *</label>
+          <input type="text" id="newWord" class="form-control" required placeholder="例如：reforestation" />
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 2fr; gap:10px;">
+          <div class="form-group">
+            <label for="newCategory">主分類 *</label>
+            <select id="newCategory" class="form-control">
+              <option value="Environment">環境</option>
+              <option value="Government">政府與公共政策</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="newSubTag">子主題標籤（選填）</label>
+          <input type="text" id="newSubTag" class="form-control" placeholder="例如：問題與污染、政策與預算" />
+        </div>
+        <div class="form-group">
+          <label for="newMeaning">中文意思 *</label>
+          <input type="text" id="newMeaning" class="form-control" required placeholder="例如：重新造林" />
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+          <div class="form-group">
+            <label for="newCollocEn">搭配詞（英文）</label>
+            <input type="text" id="newCollocEn" class="form-control" placeholder="reforestation projects" />
+          </div>
+          <div class="form-group">
+            <label for="newCollocZh">搭配詞（中文）</label>
+            <input type="text" id="newCollocZh" class="form-control" placeholder="重新造林計畫" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="newExample">例句</label>
+          <textarea id="newExample" class="form-control" rows="2" placeholder="輸入英文例句..."></textarea>
+        </div>
+        <div class="form-group">
+          <label for="newNote">備註 / 寫作提示（選填）</label>
+          <input type="text" id="newNote" class="form-control" placeholder="例如：比 pay for 更正式" />
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn-tool" data-close="addModal">取消</button>
+          <button type="submit" class="btn-tool primary">儲存卡片</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 輕量提示 Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* ======================================================================
+         1. 預設資料：IELTS 6.5–7 Environment (25) & Government (5) 核心 30 個單字
+         ====================================================================== */
+      const STORAGE_KEY = "ielts_env_flashcards_v2";
+      const LEGACY_STORAGE_KEY = "ielts_env_flashcards_v1";
+
+      const CATEGORY_NAMES = {
+        "ALL": "全部",
+        "Environment": "環境",
+        "Government": "政府與公共政策"
+      };
+
+      const DEFAULT_CARDS = [
+        // 環境 - 問題與污染 (Problems & Pollution)
+        { id: "env-01", word: "emission", pos: "n.", category: "Environment", subTag: "問題與污染", meaning: "排放物（常用複數）", collocationEn: "carbon emissions", collocationZh: "碳排放", example: "Governments must enforce stricter laws to curb industrial carbon emissions." },
+        { id: "env-02", word: "contaminate", pos: "v.", category: "Environment", subTag: "問題與污染", meaning: "污染、弄髒（多指水土、食物）", collocationEn: "contaminate water supplies", collocationZh: "污染水源", example: "Toxic chemicals from factories often contaminate local groundwater." },
+        { id: "env-03", word: "pollutant", pos: "n.", category: "Environment", subTag: "問題與污染", meaning: "污染物", collocationEn: "air pollutants", collocationZh: "空氣污染物", example: "Fine particulate matter is one of the most harmful pollutants in major cities." },
+        { id: "env-04", word: "fossil fuel", pos: "n.", category: "Environment", subTag: "問題與污染", meaning: "化石燃料", collocationEn: "reliance on fossil fuels", collocationZh: "依賴化石燃料", example: "Reducing our reliance on fossil fuels is essential to slowing climate change." },
+        { id: "env-05", word: "deforestation", pos: "n.", category: "Environment", subTag: "問題與污染", meaning: "濫伐森林", collocationEn: "widespread deforestation", collocationZh: "大規模砍伐森林", example: "Deforestation for agriculture destroys the habitats of countless species." },
+        { id: "env-06", word: "degrade", pos: "v.", category: "Environment", subTag: "問題與污染", meaning: "使惡化、降解", collocationEn: "degrade the ecosystem", collocationZh: "破壞生態系", example: "Overfarming can severely degrade soil quality over time." },
+        { id: "env-07", word: "deplete", pos: "v.", category: "Environment", subTag: "問題與污染", meaning: "耗盡、使枯竭", collocationEn: "deplete natural resources", collocationZh: "耗盡自然資源", example: "Unchecked consumption continues to deplete the Earth's finite resources." },
+        // 環境 - 生態與影響 (Ecosystem & Impacts)
+        { id: "env-08", word: "biodiversity", pos: "n.", category: "Environment", subTag: "生態與影響", meaning: "生物多樣性", collocationEn: "loss of biodiversity", collocationZh: "生物多樣性喪失", example: "Marine pollution poses a direct threat to ocean biodiversity." },
+        { id: "env-09", word: "habitat", pos: "n.", category: "Environment", subTag: "生態與影響", meaning: "棲息地", collocationEn: "natural habitat", collocationZh: "自然棲息地", example: "Urban sprawl has forced many wild animals out of their natural habitats." },
+        { id: "env-10", word: "extinction", pos: "n.", category: "Environment", subTag: "生態與影響", meaning: "滅絕", collocationEn: "on the brink of extinction", collocationZh: "瀕臨滅絕", example: "Several endangered species are currently on the brink of extinction." },
+        { id: "env-11", word: "irreversible", pos: "adj.", category: "Environment", subTag: "生態與影響", meaning: "不可逆的", collocationEn: "irreversible damage", collocationZh: "不可逆的損害", example: "Rising sea levels could cause irreversible damage to coastal communities." },
+        { id: "env-12", word: "vulnerable", pos: "adj.", category: "Environment", subTag: "生態與影響", meaning: "脆弱的、易受傷害的", collocationEn: "vulnerable ecosystems", collocationZh: "脆弱的生態系", example: "Low-lying island nations are particularly vulnerable to extreme weather." },
+        { id: "env-13", word: "drought", pos: "n.", category: "Environment", subTag: "生態與影響", meaning: "乾旱", collocationEn: "severe drought", collocationZh: "嚴重乾旱", example: "Climate change has increased the frequency of severe droughts worldwide." },
+        // 環境 - 解決與政策 (Solutions & Policies)
+        { id: "env-14", word: "sustainable", pos: "adj.", category: "Environment", subTag: "解決與政策", meaning: "永續的、可持續的", collocationEn: "sustainable development", collocationZh: "永續發展", example: "Cities should invest in sustainable public transport systems." },
+        { id: "env-15", word: "renewable", pos: "adj.", category: "Environment", subTag: "解決與政策", meaning: "可再生的", collocationEn: "renewable energy sources", collocationZh: "再生能源", example: "Solar and wind power are the fastest-growing renewable energy sources." },
+        { id: "env-16", word: "mitigate", pos: "v.", category: "Environment", subTag: "解決與政策", meaning: "減輕、緩和", collocationEn: "mitigate the impact of", collocationZh: "減輕……的影響", example: "Planting more trees in urban areas can help mitigate the heat island effect." },
+        { id: "env-17", word: "conservation", pos: "n.", category: "Environment", subTag: "解決與政策", meaning: "保育、節約", collocationEn: "wildlife conservation", collocationZh: "野生動物保育", example: "Public funding is crucial for effective wildlife conservation programs." },
+        { id: "env-18", word: "biodegradable", pos: "adj.", category: "Environment", subTag: "解決與政策", meaning: "可生物分解的", collocationEn: "biodegradable packaging", collocationZh: "可分解包裝", example: "Supermarkets are gradually switching to biodegradable bags to cut plastic waste." },
+        { id: "env-19", word: "offset", pos: "v.", category: "Environment", subTag: "解決與政策", meaning: "抵消、彌補", collocationEn: "offset carbon footprint", collocationZh: "抵消碳足跡", example: "Some airlines allow passengers to offset their carbon emissions by donating to reforestation." },
+        { id: "env-20", word: "incentive", pos: "n.", category: "Environment", subTag: "解決與政策", meaning: "誘因、激勵措施", collocationEn: "financial incentives", collocationZh: "財政誘因", example: "Tax breaks serve as strong financial incentives for households to install solar panels." },
+        // 環境 - 責任與罰則 (Accountability & Policy)
+        { id: "env-21", word: "polluter pays principle", pos: "n. phrase", category: "Environment", subTag: "責任與罰則", meaning: "污染者付費原則", collocationEn: "enforce the polluter pays principle", collocationZh: "落實污染者付費原則", example: "Under the polluter pays principle, factories must bear the financial burden of cleaning up toxic waste." },
+        { id: "env-22", word: "accountable", pos: "adj.", category: "Environment", subTag: "責任與罰則", meaning: "負有責任的、須負責的", collocationEn: "hold corporations accountable", collocationZh: "追究企業責任", example: "Strict regulations are needed to hold major corporations accountable for their environmental footprint." },
+        { id: "env-23", word: "financial burden", pos: "n. phrase", category: "Environment", subTag: "責任與罰則", meaning: "財政負擔、經濟負擔", collocationEn: "shift the financial burden", collocationZh: "轉嫁/轉移財政負擔", example: "Taxpayers should not have to carry the financial burden of remediating industrial pollution." },
+        { id: "env-24", word: "subsidize", pos: "v.", category: "Environment", subTag: "責任與罰則", meaning: "補貼、資助", collocationEn: "subsidize clean-up initiatives", collocationZh: "補貼清理計畫", example: "Some argue the government should subsidize green technologies rather than directly paying for waste cleanup." },
+        { id: "env-25", word: "deterrent", pos: "n.", category: "Environment", subTag: "責任與罰則", meaning: "嚇阻力、威懾因素", collocationEn: "act as a strong deterrent", collocationZh: "發揮強大的嚇阻作用", example: "Heavy fines can act as a strong deterrent against illegal dumping by manufacturing firms." },
+        // 政府與公共政策 (Government & Public Policy)
+        { id: "gov-01", word: "public funds", pos: "n. phr.", category: "Government", subTag: "公共財政", meaning: "公共資金、公帑", collocationEn: "allocate public funds", collocationZh: "分配公共資金", example: "Rather than relying on public funds to clear up industrial waste, governments should hold polluting companies accountable.", note: "寫作常替換 government money，搭配 allocate / divert / spend。" },
+        { id: "gov-02", word: "essential public services", pos: "n. phr.", category: "Government", subTag: "公共服務", meaning: "基本公共服務", collocationEn: "fund essential public services", collocationZh: "資助基本公共服務", example: "Redirecting tax revenue to pollution cleanup could compromise the funding of essential public services such as healthcare and education.", note: "指醫療、教育、交通、警消等基礎建設與服務。" },
+        { id: "gov-03", word: "cover the cost", pos: "v. phr.", category: "Government", subTag: "成本分攤", meaning: "支付／負擔費用", collocationEn: "cover the cost of cleanup", collocationZh: "支付清理費用", example: "Firms that profit from polluting activities should be legally required to cover the cost of environmental remediation.", note: "比 pay for 更正式，常用於 Task 2 討論成本分攤。" },
+        { id: "gov-04", word: "reduce energy demand", pos: "v. phr.", category: "Government", subTag: "政策與能源", meaning: "降低能源需求", collocationEn: "effectively reduce energy demand", collocationZh: "有效降低能源需求", example: "Higher electricity tariffs and green building standards can encourage households to reduce energy demand.", note: "可用於能源轉型、政府法規與個人責任的論點。" },
+        { id: "gov-05", word: "benefit from", pos: "v. phr.", category: "Government", subTag: "政策效益", meaning: "從……中受益", collocationEn: "benefit from cleaner air", collocationZh: "受益於更乾淨的空氣", example: "Society as a whole stands to benefit from stricter environmental regulations funded by polluters.", note: "高頻萬用搭配，主詞通常為人、企業或社會，後面接受益的事物或政策。" }
+      ];
+
+      /* ======================================================================
+         2. 狀態管理與 localStorage 讀寫（自動升級並保留使用者自訂卡片）
+         ====================================================================== */
+      let state = {
+        cards: [],
+        deck: [], // 目前分類（或洗牌後）的翻牌順序
+        currentIndex: 0,
+        currentMode: "study", // "study" | "overview"
+        currentCategory: "ALL",
+        searchQuery: "",
+        isFlipped: false
+      };
+
+      function loadCards() {
+        let customCards = [];
+        try {
+          // 優先讀取 v2；若無則嘗試從舊版 v1 移轉自訂卡片
+          const rawV2 = localStorage.getItem(STORAGE_KEY);
+          const rawV1 = localStorage.getItem(LEGACY_STORAGE_KEY);
+          const raw = rawV2 || rawV1;
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed.cards)) {
+              customCards = parsed.cards
+                .filter((c) => String(c.id).startsWith("custom-"))
+                .map((c) => {
+                  // 舊版自訂環境子分類自動歸入 Environment 主分類
+                  if (c.category !== "Environment" && c.category !== "Government") {
+                    return { ...c, subTag: c.subTag || c.category, category: "Environment" };
+                  }
+                  return c;
+                });
+            }
+          }
+        } catch (err) {
+          customCards = [];
+        }
+
+        // 合併 30 張預設卡片 + 使用者自訂卡片
+        state.cards = [...DEFAULT_CARDS, ...customCards];
+        saveCards();
+      }
+
+      function saveCards() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({ cards: state.cards }));
+        } catch (err) {
+          showToast("儲存失敗，請檢查瀏覽器儲存空間。");
+        }
+      }
+
+      function updateFilterPillCounts() {
+        const total = state.cards.length;
+        const envCount = state.cards.filter((c) => c.category === "Environment").length;
+        const govCount = state.cards.filter((c) => c.category === "Government").length;
+        document.querySelectorAll(".filter-pill").forEach((pill) => {
+          const cat = pill.dataset.category;
+          if (cat === "ALL") pill.textContent = `全部 (${total})`;
+          else if (cat === "Environment") pill.textContent = `環境 (${envCount})`;
+          else if (cat === "Government") pill.textContent = `政府與公共政策 (${govCount})`;
+        });
+      }
+
+      function rebuildDeck(resetIndex = true) {
+        state.deck = state.currentCategory === "ALL"
+          ? [...state.cards]
+          : state.cards.filter((c) => c.category === state.currentCategory);
+
+        if (resetIndex) {
+          state.currentIndex = 0;
+        } else if (state.currentIndex >= state.deck.length) {
+          state.currentIndex = Math.max(0, state.deck.length - 1);
+        }
+      }
+
+      /* ======================================================================
+         3. DOM 元素快取與輔助函式
+         ====================================================================== */
+      const el = {
+        totalCountLabel: document.getElementById("totalCountLabel"),
+        tabStudy: document.getElementById("tabStudy"),
+        tabOverview: document.getElementById("tabOverview"),
+        studyView: document.getElementById("studyView"),
+        overviewView: document.getElementById("overviewView"),
+        searchBox: document.getElementById("searchBox"),
+        searchInput: document.getElementById("searchInput"),
+        btnClearSearch: document.getElementById("btnClearSearch"),
+        currentCategoryLabel: document.getElementById("currentCategoryLabel"),
+        progressCounter: document.getElementById("progressCounter"),
+        progressFill: document.getElementById("progressFill"),
+        cardScene: document.getElementById("cardScene"),
+        emptyState: document.getElementById("emptyState"),
+        navControls: document.getElementById("navControls"),
+        btnPrev: document.getElementById("btnPrev"),
+        btnFlip: document.getElementById("btnFlip"),
+        btnNext: document.getElementById("btnNext"),
+        btnShuffle: document.getElementById("btnShuffle"),
+        frontCategory: document.getElementById("frontCategory"),
+        frontSubTag: document.getElementById("frontSubTag"),
+        frontIndex: document.getElementById("frontIndex"),
+        frontWord: document.getElementById("frontWord"),
+        frontPos: document.getElementById("frontPos"),
+        backCategory: document.getElementById("backCategory"),
+        backSubTag: document.getElementById("backSubTag"),
+        backWordSummary: document.getElementById("backWordSummary"),
+        backMeaning: document.getElementById("backMeaning"),
+        backCollocationEn: document.getElementById("backCollocationEn"),
+        backCollocationZh: document.getElementById("backCollocationZh"),
+        backExample: document.getElementById("backExample"),
+        backNote: document.getElementById("backNote"),
+        overviewCount: document.getElementById("overviewCount"),
+        overviewGrid: document.getElementById("overviewGrid"),
+        overviewEmpty: document.getElementById("overviewEmpty"),
+        toast: document.getElementById("toast")
+      };
+
+      let toastTimer = null;
+      function showToast(msg) {
+        el.toast.textContent = msg;
+        el.toast.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.toast.classList.remove("show"), 2400);
+      }
+
+      function escapeHtml(str) {
+        return String(str || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function getCategoryBadgeClass(cat) {
+        if (cat === "Government") return "badge-government";
+        if (cat === "Environment") return "badge-solutions";
+        return "badge-accountability";
+      }
+
+      function getCategoryDisplay(cat) {
+        return CATEGORY_NAMES[cat] || cat;
+      }
+
+      function getOverviewCards() {
+        let list = state.currentCategory === "ALL"
+          ? state.cards
+          : state.cards.filter((c) => c.category === state.currentCategory);
+
+        if (state.searchQuery.trim() !== "") {
+          const q = state.searchQuery.trim().toLowerCase();
+          list = list.filter((c) =>
+            (c.word || "").toLowerCase().includes(q) ||
+            (c.meaning || "").toLowerCase().includes(q) ||
+            (c.collocationEn || "").toLowerCase().includes(q) ||
+            (c.collocationZh || "").toLowerCase().includes(q) ||
+            (c.subTag || "").toLowerCase().includes(q) ||
+            (c.note || "").toLowerCase().includes(q)
+          );
+        }
+        return list;
+      }
+
+      /* ======================================================================
+         4. Web Speech API 語音朗讀
+         ====================================================================== */
+      function speakEnglish(text) {
+        if (!("speechSynthesis" in window)) {
+          showToast("您的瀏覽器不支援語音朗讀功能。");
+          return;
+        }
+        try {
+          window.speechSynthesis.cancel();
+          const utter = new SpeechSynthesisUtterance(text);
+          utter.lang = "en-US";
+          utter.rate = 0.92;
+          window.speechSynthesis.speak(utter);
+        } catch (err) {
+          showToast("語音播放失敗，請稍後再試。");
+        }
+      }
+
+      /* ======================================================================
+         5. 模式切換與畫面渲染
+         ====================================================================== */
+      function switchMode(mode) {
+        state.currentMode = mode;
+        const isStudy = mode === "study";
+        el.tabStudy.classList.toggle("active", isStudy);
+        el.tabStudy.setAttribute("aria-selected", String(isStudy));
+        el.tabOverview.classList.toggle("active", !isStudy);
+        el.tabOverview.setAttribute("aria-selected", String(!isStudy));
+
+        el.studyView.classList.toggle("hidden", !isStudy);
+        el.overviewView.classList.toggle("hidden", isStudy);
+        el.searchBox.classList.toggle("hidden", isStudy);
+
+        if (isStudy) {
+          renderCard();
+        } else {
+          renderOverview();
+        }
+      }
+
+      function setFlipped(flipped) {
+        state.isFlipped = flipped;
+        el.cardScene.classList.toggle("is-flipped", flipped);
+      }
+
+      function renderCard() {
+        el.totalCountLabel.textContent = state.cards.length;
+        updateFilterPillCounts();
+        el.currentCategoryLabel.textContent = `目前分類：${getCategoryDisplay(state.currentCategory)}`;
+
+        const total = state.deck.length;
+        if (total === 0) {
+          el.cardScene.classList.add("hidden");
+          el.emptyState.classList.add("visible");
+          el.navControls.classList.add("hidden");
+          el.btnShuffle.classList.add("hidden");
+          el.progressCounter.textContent = "0 / 0";
+          el.progressFill.style.width = "0%";
+          return;
+        }
+
+        el.cardScene.classList.remove("hidden");
+        el.emptyState.classList.remove("visible");
+        el.navControls.classList.remove("hidden");
+        el.btnShuffle.classList.remove("hidden");
+
+        const idx = state.currentIndex;
+        const card = state.deck[idx];
+        const badgeClass = getCategoryBadgeClass(card.category);
+        const displayCat = getCategoryDisplay(card.category);
+
+        el.progressCounter.textContent = `${idx + 1} / ${total}`;
+        el.progressFill.style.width = `${Math.round(((idx + 1) / total) * 100)}%`;
+
+        el.frontCategory.className = `badge-category ${badgeClass}`;
+        el.frontCategory.textContent = displayCat;
+        el.backCategory.className = `badge-category ${badgeClass}`;
+        el.backCategory.textContent = displayCat;
+
+        if (card.subTag) {
+          el.frontSubTag.textContent = card.subTag;
+          el.frontSubTag.classList.remove("hidden");
+          el.backSubTag.textContent = card.subTag;
+          el.backSubTag.classList.remove("hidden");
+        } else {
+          el.frontSubTag.classList.add("hidden");
+          el.backSubTag.classList.add("hidden");
+        }
+
+        el.frontIndex.textContent = `#${idx + 1}`;
+        el.frontWord.textContent = card.word;
+        el.frontPos.textContent = card.pos;
+        el.backWordSummary.textContent = `${card.word} (${card.pos})`;
+        el.backMeaning.textContent = card.meaning;
+        el.backCollocationEn.textContent = card.collocationEn || "—";
+        el.backCollocationZh.textContent = card.collocationZh ? `(${card.collocationZh})` : "";
+        el.backExample.textContent = card.example || "—";
+
+        if (card.note) {
+          el.backNote.textContent = `💡 ${card.note}`;
+          el.backNote.classList.remove("hidden");
+        } else {
+          el.backNote.classList.add("hidden");
+        }
+
+        el.btnPrev.disabled = idx === 0;
+        el.btnNext.disabled = idx === total - 1;
+
+        setFlipped(false);
+      }
+
+      function renderOverview() {
+        el.totalCountLabel.textContent = state.cards.length;
+        updateFilterPillCounts();
+        const list = getOverviewCards();
+        el.overviewCount.textContent = list.length;
+
+        if (list.length === 0) {
+          el.overviewGrid.innerHTML = "";
+          el.overviewEmpty.classList.remove("hidden");
+          return;
+        }
+
+        el.overviewEmpty.classList.add("hidden");
+        el.overviewGrid.innerHTML = list.map((card) => {
+          const badgeClass = getCategoryBadgeClass(card.category);
+          const displayCat = getCategoryDisplay(card.category);
+          const isCustom = String(card.id).startsWith("custom-");
+
+          return `
+            <article class="ov-card" data-id="${escapeHtml(card.id)}">
+              <div class="ov-top">
+                <div class="badge-group">
+                  <span class="badge-category ${badgeClass}">${escapeHtml(displayCat)}</span>
+                  ${card.subTag ? `<span class="badge-sub">${escapeHtml(card.subTag)}</span>` : ""}
+                </div>
+              </div>
+              <div class="ov-word-row">
+                <div>
+                  <span class="ov-word">${escapeHtml(card.word)}</span>
+                  <span class="ov-pos">${escapeHtml(card.pos)}</span>
+                </div>
+                <button type="button" class="btn-speak small" data-action="speak" data-word="${escapeHtml(card.word)}" aria-label="朗讀 ${escapeHtml(card.word)}">
+                  🔊
+                </button>
+              </div>
+              <div class="ov-meaning">${escapeHtml(card.meaning)}</div>
+              <div class="ov-colloc">
+                <span class="ov-colloc-en">${escapeHtml(card.collocationEn || "—")}</span>
+                ${card.collocationZh ? `<span class="ov-colloc-zh">(${escapeHtml(card.collocationZh)})</span>` : ""}
+              </div>
+              <p class="ov-example">${escapeHtml(card.example || "—")}</p>
+              ${card.note ? `<div class="ov-note">💡 ${escapeHtml(card.note)}</div>` : ""}
+              <div class="ov-actions">
+                <button type="button" class="btn-ov-action" data-action="jump" data-id="${escapeHtml(card.id)}">
+                  🗂 跳至此卡
+                </button>
+                ${isCustom ? `
+                  <button type="button" class="btn-ov-action delete" data-action="delete" data-id="${escapeHtml(card.id)}">
+                    🗑 刪除
+                  </button>
+                ` : `<span style="font-size:0.72rem; color:var(--text-muted);">內建單字</span>`}
+              </div>
+            </article>
+          `;
+        }).join("");
+      }
+
+      /* ======================================================================
+         6. 翻牌導覽與洗牌邏輯
+         ====================================================================== */
+      function goPrev() {
+        if (state.currentIndex > 0) {
+          state.currentIndex -= 1;
+          renderCard();
+        }
+      }
+
+      function goNext() {
+        if (state.currentIndex < state.deck.length - 1) {
+          state.currentIndex += 1;
+          renderCard();
+        }
+      }
+
+      function shuffleDeck() {
+        if (state.deck.length <= 1) return;
+        for (let i = state.deck.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [state.deck[i], state.deck[j]] = [state.deck[j], state.deck[i]];
+        }
+        state.currentIndex = 0;
+        renderCard();
+        showToast("已隨機洗牌！");
+      }
+
+      /* ======================================================================
+         7. 事件綁定
+         ====================================================================== */
+      el.tabStudy.addEventListener("click", () => switchMode("study"));
+      el.tabOverview.addEventListener("click", () => switchMode("overview"));
+
+      el.cardScene.addEventListener("click", (e) => {
+        if (e.target.closest(".btn-speak")) return;
+        if (state.deck.length === 0) return;
+        setFlipped(!state.isFlipped);
+      });
+
+      el.btnFlip.addEventListener("click", () => {
+        if (state.deck.length > 0) setFlipped(!state.isFlipped);
+      });
+      el.btnPrev.addEventListener("click", goPrev);
+      el.btnNext.addEventListener("click", goNext);
+      el.btnShuffle.addEventListener("click", shuffleDeck);
+
+      document.getElementById("btnSpeakWord").addEventListener("click", (e) => {
+        e.stopPropagation();
+        const card = state.deck[state.currentIndex];
+        if (card) speakEnglish(card.word);
+      });
+
+      document.getElementById("btnSpeakExample").addEventListener("click", (e) => {
+        e.stopPropagation();
+        const card = state.deck[state.currentIndex];
+        if (card && card.example) speakEnglish(card.example);
+      });
+
+      // 分類篩選器
+      document.querySelectorAll(".filter-pill").forEach((pill) => {
+        pill.addEventListener("click", () => {
+          document.querySelectorAll(".filter-pill").forEach((p) => p.classList.remove("active"));
+          pill.classList.add("active");
+          state.currentCategory = pill.dataset.category;
+          rebuildDeck(true);
+          if (state.currentMode === "study") renderCard();
+          else renderOverview();
+        });
+      });
+
+      // 總覽搜尋列
+      el.searchInput.addEventListener("input", () => {
+        state.searchQuery = el.searchInput.value;
+        el.btnClearSearch.classList.toggle("hidden", !state.searchQuery);
+        renderOverview();
+      });
+
+      el.btnClearSearch.addEventListener("click", () => {
+        state.searchQuery = "";
+        el.searchInput.value = "";
+        el.btnClearSearch.classList.add("hidden");
+        renderOverview();
+        el.searchInput.focus();
+      });
+
+      // 總覽卡片按鈕委派（發音 / 跳至此卡 / 刪除自訂卡）
+      el.overviewGrid.addEventListener("click", (e) => {
+        const btn = e.target.closest("button[data-action]");
+        if (!btn) return;
+        const action = btn.dataset.action;
+
+        if (action === "speak") {
+          speakEnglish(btn.dataset.word);
+        } else if (action === "jump") {
+          const targetId = btn.dataset.id;
+          let targetIdx = state.deck.findIndex((c) => c.id === targetId);
+          if (targetIdx === -1) {
+            state.currentCategory = "ALL";
+            document.querySelectorAll(".filter-pill").forEach((p) => {
+              p.classList.toggle("active", p.dataset.category === "ALL");
+            });
+            rebuildDeck(false);
+            targetIdx = state.deck.findIndex((c) => c.id === targetId);
+          }
+          if (targetIdx !== -1) {
+            state.currentIndex = targetIdx;
+            switchMode("study");
+          }
+        } else if (action === "delete") {
+          const targetId = btn.dataset.id;
+          const targetCard = state.cards.find((c) => c.id === targetId);
+          if (!targetCard) return;
+          state.cards = state.cards.filter((c) => c.id !== targetId);
+          saveCards();
+          rebuildDeck(false);
+          renderOverview();
+          showToast(`已刪除「${targetCard.word}」`);
+        }
+      });
+
+      // 鍵盤快捷鍵（僅在翻牌練習模式啟用）
+      document.addEventListener("keydown", (e) => {
+        if (state.currentMode !== "study") return;
+        if (document.querySelector(".modal-backdrop.open")) return;
+        if (["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) return;
+
+        if (e.code === "Space" || e.code === "Enter") {
+          e.preventDefault();
+          if (state.deck.length > 0) setFlipped(!state.isFlipped);
+        } else if (e.code === "ArrowLeft") {
+          e.preventDefault();
+          goPrev();
+        } else if (e.code === "ArrowRight") {
+          e.preventDefault();
+          goNext();
+        } else if (e.key === "s" || e.key === "S") {
+          e.preventDefault();
+          shuffleDeck();
+        }
+      });
+
+      // 彈窗控制
+      function openModal(id) { document.getElementById(id).classList.add("open"); }
+      function closeModal(id) { document.getElementById(id).classList.remove("open"); }
+
+      document.getElementById("btnOpenAdd").addEventListener("click", () => openModal("addModal"));
+      document.querySelectorAll("[data-close]").forEach((btn) => {
+        btn.addEventListener("click", () => closeModal(btn.dataset.close));
+      });
+      document.querySelectorAll(".modal-backdrop").forEach((backdrop) => {
+        backdrop.addEventListener("click", (e) => {
+          if (e.target === backdrop) backdrop.classList.remove("open");
+        });
+      });
+
+      // 新增自訂卡片
+      document.getElementById("addCardForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const word = document.getElementById("newWord").value.trim();
+        const pos = document.getElementById("newPos").value.trim();
+        const category = document.getElementById("newCategory").value;
+        const subTag = document.getElementById("newSubTag").value.trim();
+        const meaning = document.getElementById("newMeaning").value.trim();
+        const collocationEn = document.getElementById("newCollocEn").value.trim();
+        const collocationZh = document.getElementById("newCollocZh").value.trim();
+        const example = document.getElementById("newExample").value.trim();
+        const note = document.getElementById("newNote").value.trim();
+
+        if (!word || !pos || !meaning) return;
+
+        const id = "custom-" + Date.now();
+        state.cards.push({ id, word, pos, category, subTag, meaning, collocationEn, collocationZh, example, note });
+        saveCards();
+        rebuildDeck(false);
+
+        e.target.reset();
+        closeModal("addModal");
+        if (state.currentMode === "study") renderCard();
+        else renderOverview();
+        showToast(`已新增單字「${word}」！`);
+      });
+
+      // 匯出 JSON
+      document.getElementById("btnExport").addEventListener("click", () => {
+        const payload = JSON.stringify({ cards: state.cards }, null, 2);
+        const blob = new Blob([payload], { type: "application/json" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = `ielts-env-flashcards-${new Date().toISOString().slice(0, 10)}.json`;
+        a.click();
+        URL.revokeObjectURL(url);
+        showToast("已匯出 JSON 備份檔案。");
+      });
+
+      // 匯入 JSON
+      const importInput = document.getElementById("importFileInput");
+      document.getElementById("btnImport").addEventListener("click", () => importInput.click());
+      importInput.addEventListener("change", (e) => {
+        const file = e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const parsed = JSON.parse(reader.result);
+            const importedCards = Array.isArray(parsed) ? parsed : parsed.cards;
+            if (!Array.isArray(importedCards)) throw new Error("格式不符");
+            state.cards = importedCards;
+            saveCards();
+            rebuildDeck(true);
+            if (state.currentMode === "study") renderCard();
+            else renderOverview();
+            showToast(`成功匯入 ${state.cards.length} 張卡片！`);
+          } catch (err) {
+            showToast("匯入失敗：請確認 JSON 檔案格式正確。");
+          }
+          importInput.value = "";
+        };
+        reader.readAsText(file);
+      });
+
+      /* ======================================================================
+         8. 初始化
+         ====================================================================== */
+      loadCards();
+      rebuildDeck(true);
+      renderCard();
+    })();
+  </script>
+</body>
+</html>
